@@ -36,7 +36,7 @@ export default function Home() {
                 </span>
               </h1>
               <p className="text-lg md:text-xl lg:text-2xl text-slate-300 mb-12 leading-relaxed max-w-3xl">
-                I&apos;m a <strong className="text-purple-400">Software Engineering Manager</strong> at AWS, leading teams building the systems that secure Amazon&apos;s data centers across 2,355+ facilities. AI-powered threat detection, on-premises edge video, automated device provisioning, and real-time camera compliance monitoring. Where software failures have physical consequences.
+                I&apos;m a <strong className="text-purple-400">Software Engineering Manager</strong> at AWS, leading teams building the systems that secure Amazon&apos;s data centers across 2,355+ facilities. AI-powered threat detection, on-premises edge computing, video streaming infrastructure, and automated device provisioning. Where software failures have physical consequences.
               </p>
               <div className="flex flex-wrap gap-4">
                 <a href="#expertise" className="px-6 py-3 bg-gradient-to-r from-purple-600 to-blue-600 text-white rounded-lg font-medium hover:from-purple-700 hover:to-blue-700 transition-all">
