@@ -78,7 +78,7 @@ export default function Home() {
               </div>
               <div>
                 <h3 className="text-lg font-semibold text-white mb-1 group-hover:text-purple-400 transition-colors">DC Infrastructure & Edge Computing</h3>
-                <p className="text-slate-400 leading-relaxed">Air-gapped deployment, store-and-forward resilience, staggered fleet rollouts, local-first architectures that survive connectivity loss.</p>
+                <p className="text-slate-400 leading-relaxed">Designing systems that operate in constrained environments with unreliable connectivity, strict network isolation, and no tolerance for data loss.</p>
               </div>
             </div>
 
@@ -90,7 +90,7 @@ export default function Home() {
               </div>
               <div>
                 <h3 className="text-lg font-semibold text-white mb-1 group-hover:text-purple-400 transition-colors">AI/ML Systems in Production</h3>
-                <p className="text-slate-400 leading-relaxed">Shadow mode rollout methodology, per-site evaluation frameworks with automatic reversion, organizational trust-building for replacing manual processes with AI.</p>
+                <p className="text-slate-400 leading-relaxed">Taking ML models from prototype to production safely. Phased rollouts with automatic rollback, building organizational trust to replace manual processes with automation.</p>
               </div>
             </div>
 
@@ -102,7 +102,7 @@ export default function Home() {
               </div>
               <div>
                 <h3 className="text-lg font-semibold text-white mb-1 group-hover:text-purple-400 transition-colors">Fleet Automation & Cross-Org Programs</h3>
-                <p className="text-slate-400 leading-relaxed">Event-driven automation at scale, cross-org coalition building, phased delivery with independent milestones so teams ship without blocking each other.</p>
+                <p className="text-slate-400 leading-relaxed">Automating provisioning and lifecycle management across large device fleets. Leading programs that span multiple organizations and leadership chains.</p>
               </div>
             </div>
 
@@ -114,7 +114,7 @@ export default function Home() {
               </div>
               <div>
                 <h3 className="text-lg font-semibold text-white mb-1 group-hover:text-purple-400 transition-colors">Engineering Leadership</h3>
-                <p className="text-slate-400 leading-relaxed">Building teams from zero, hands-on code reviews and architecture decisions, stretch assignments matched to career goals. Structured autonomy.</p>
+                <p className="text-slate-400 leading-relaxed">Growing teams and individuals. Staying hands-on technically while creating the space for engineers to own their work and develop their careers.</p>
               </div>
             </div>
           </div>
@@ -207,7 +207,7 @@ export default function Home() {
             <div className="bg-slate-900/50 backdrop-blur-sm border border-slate-700 rounded-xl p-8 hover:border-purple-500/50 transition-all">
               <div className="flex items-start justify-between mb-4">
                 <div>
-                  <h3 className="text-xl md:text-2xl font-semibold text-white mb-2">Software Engineering Manager, Physical Security Technology (TS/SCI) @ AWS</h3>
+                  <h3 className="text-xl md:text-2xl font-semibold text-white mb-2">Software Engineering Manager, Physical Security Technology @ AWS</h3>
                   <p className="text-purple-400 mb-4">February 2024 - Present</p>
                 </div>
                 <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-blue-500 rounded-lg flex items-center justify-center shrink-0 ml-4">
@@ -216,9 +216,9 @@ export default function Home() {
               </div>
               <ul className="text-slate-300 leading-relaxed space-y-3">
                 <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Lead two teams building the Optics video platform, securing AWS data centers, fulfillment centers, and Prime Air facilities worldwide</li>
-                <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Design ML-powered unauthorized access detection targeting 48% reduction of false alarms and 43,000+ hours of annual investigation time savings</li>
-                <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Architect resilient on-premises edge computing and video streaming solutions for air-gapped environments with bi-weekly release cycles</li>
-                <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Drive zero-touch provisioning roadmap across four organizations, cutting device deployment from 6 weeks to 2 per site</li>
+                <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Design ML-powered threat detection and camera compliance systems replacing manual security processes</li>
+                <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Architect resilient on-premises edge computing and video streaming solutions for network-isolated environments</li>
+                <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Drive zero-touch provisioning roadmap across multiple organizations, automating device deployment for new data center builds</li>
               </ul>
             </div>
 
@@ -233,7 +233,7 @@ export default function Home() {
                 </div>
               </div>
               <ul className="text-slate-300 leading-relaxed space-y-3">
-                <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Managed 12 engineers automating privacy compliance (GDPR, CCPA, DMA) across 10+ product lines serving hundreds of millions of customers</li>
+                <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Managed a team automating privacy compliance (GDPR, CCPA, DMA) across 10+ product lines serving hundreds of millions of customers</li>
                 <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Built automated DSAR detection reducing unknown coverage areas by 75.5% across DynamoDB, Redshift, and S3</li>
                 <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Designed data governance system achieving 85% automated policy verification across 1,600+ datasets</li>
               </ul>
@@ -291,42 +291,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Leadership */}
-      <section id="leadership" className="py-24 px-6 bg-slate-900">
-        <div className="max-w-6xl mx-auto">
-          <div className="mb-16 text-center">
-            <h2 className="text-3xl md:text-5xl font-light text-white mb-4">
-              Leadership through real experience.
-            </h2>
-            <p className="text-slate-300 text-lg max-w-3xl mx-auto">
-              My approach comes from managing teams where you can&apos;t just roll back and try again. If the deployment breaks video recording at a site, there&apos;s a real security gap until it&apos;s fixed. That urgency shapes everything about how I manage.
-            </p>
-          </div>
-          <div className="max-w-4xl mx-auto space-y-6">
-            <div className="bg-slate-800/50 backdrop-blur-sm border border-slate-700 rounded-xl p-8">
-              <h3 className="text-xl font-semibold text-white mb-4">Give engineers the hardest problem they can handle, then get out of the way.</h3>
-              <p className="text-lg text-slate-300 leading-relaxed">
-                I match engineers to problems that stretch them, give them the context to make good decisions without me, and protect their time from organizational noise. I stay technically involved: code reviews on critical paths, architecture decisions, and writing the business case for our largest cross-org program myself. But I measure my impact by how independently my team operates, not by how much I personally contribute.
-              </p>
-            </div>
-            <div className="bg-slate-800/50 backdrop-blur-sm border border-slate-700 rounded-xl p-8">
-              <h3 className="text-xl font-semibold text-white mb-4">Build coalitions, not empires.</h3>
-              <p className="text-lg text-slate-300 leading-relaxed">
-                The hardest problems in infrastructure live in the gaps between organizations. Our largest program required aligning four teams with four leadership chains, none reporting to me. I wrote the business case, ran working sessions where each team&apos;s constraints were reflected in the design, and structured delivery so one team&apos;s delay couldn&apos;t block another&apos;s value. The team that initially pushed back became our strongest advocates after they co-designed the safety checks. Alignment comes from co-creation, not convincing.
-              </p>
-            </div>
-            <div className="bg-slate-800/50 backdrop-blur-sm border border-slate-700 rounded-xl p-8">
-              <h3 className="text-xl font-semibold text-white mb-4">Invest in people like it&apos;s engineering work.</h3>
-              <p className="text-lg text-slate-300 leading-relaxed">
-                I&apos;ve coached engineers to promotion and supported transitions into new roles. Career development isn&apos;t a quarterly conversation. It&apos;s collecting evidence month over month, matching stretch assignments to individual goals, and advocating with specifics rather than generalities. I rotate strong engineers across workstreams deliberately so they don&apos;t stale out. The variety is often the single biggest retention lever, especially in a domain where &quot;cool product&quot; isn&apos;t the draw.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Background: Education, Certs, Skills */}
-      <section className="py-16 px-6 bg-slate-800">
+      <section className="py-16 px-6 bg-slate-900">
         <div className="max-w-6xl mx-auto">
           <div className="mb-12 text-center">
             <h2 className="text-2xl md:text-3xl font-light text-white mb-2">
@@ -354,7 +320,41 @@ export default function Home() {
             <div>
               <h3 className="text-sm font-semibold text-purple-400 uppercase tracking-wider mb-4">Technical Skills</h3>
               <p className="text-slate-300 text-sm leading-relaxed">
-                Java, Python, C/C++, TypeScript, C#, SQL. DC infrastructure management, fleet provisioning, edge computing, air-gapped deployment, ML/AI pipelines, distributed systems.
+                Java, Python, C/C++, TypeScript, C#, SQL. DC infrastructure management, fleet provisioning, edge computing, ML/AI pipelines, distributed systems.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Leadership */}
+      <section id="leadership" className="py-24 px-6 bg-slate-800">
+        <div className="max-w-6xl mx-auto">
+          <div className="mb-16 text-center">
+            <h2 className="text-3xl md:text-5xl font-light text-white mb-4">
+              Leadership through real experience.
+            </h2>
+            <p className="text-slate-300 text-lg max-w-3xl mx-auto">
+              Six years of managing engineers across privacy, compliance, and physical security. Three things I keep coming back to.
+            </p>
+          </div>
+          <div className="max-w-4xl mx-auto space-y-6">
+            <div className="bg-slate-900/50 backdrop-blur-sm border border-slate-700 rounded-xl p-8">
+              <h3 className="text-xl font-semibold text-white mb-4">Give engineers the hardest problem they can handle, then get out of the way.</h3>
+              <p className="text-lg text-slate-300 leading-relaxed">
+                I match engineers to problems that stretch them, give them the context to make good decisions without me, and protect their time from organizational noise. Autonomy paired with guardrails: engineers own their decisions, but deployment methodology ensures mistakes are caught before they reach production. I stay technically involved through code reviews and architecture decisions, but I measure my impact by how independently my team operates.
+              </p>
+            </div>
+            <div className="bg-slate-900/50 backdrop-blur-sm border border-slate-700 rounded-xl p-8">
+              <h3 className="text-xl font-semibold text-white mb-4">Build coalitions, not empires.</h3>
+              <p className="text-lg text-slate-300 leading-relaxed">
+                The hardest problems in infrastructure live in the gaps between organizations. I&apos;ve led programs that required aligning teams across multiple leadership chains, none reporting to me. The pattern that works: run working sessions where each team&apos;s constraints shape the design, structure delivery so one team&apos;s delay can&apos;t block another&apos;s value, and let skeptics co-author the safety checks. Alignment comes from co-creation, not convincing.
+              </p>
+            </div>
+            <div className="bg-slate-900/50 backdrop-blur-sm border border-slate-700 rounded-xl p-8">
+              <h3 className="text-xl font-semibold text-white mb-4">Invest in people like it&apos;s engineering work.</h3>
+              <p className="text-lg text-slate-300 leading-relaxed">
+                I&apos;ve coached engineers to promotion and supported transitions into new roles. Career development isn&apos;t a quarterly conversation. It&apos;s collecting evidence month over month, matching stretch assignments to individual goals, and advocating with specifics rather than generalities. I rotate strong engineers across workstreams deliberately so they keep growing. The variety and technical depth are often the strongest retention levers.
               </p>
             </div>
           </div>
@@ -368,7 +368,7 @@ export default function Home() {
             What I&apos;m looking for.
           </h2>
           <p className="text-lg text-slate-300 leading-relaxed">
-            I&apos;m interested in roles where software directly manages physical infrastructure: fleet management, data center automation, infrastructure reliability. Same domain I work in today, different layer.
+            I&apos;m interested in roles where software directly manages physical infrastructure: fleet management, data center automation, infrastructure reliability at global scale. I want to work on systems where uptime matters, where the engineering challenges are in coordination and fault tolerance, and where the team I build has real ownership over what they ship.
           </p>
         </div>
       </section>
