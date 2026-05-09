@@ -186,7 +186,7 @@ export default function Home() {
                 <h3 className="text-xl font-semibold text-white">OVS (Optics Video Streams)</h3>
               </div>
               <p className="text-slate-300 leading-relaxed">
-                Self-managed video streaming platform replacing AWS Kinesis Video Streams across the entire camera fleet. Cameras generate HLS segments and upload directly to S3, delivered through CloudFront with signed cookie authentication. Achieves 10x cost reduction per camera, removes KVS&apos;s 10-session concurrency limit, and unblocks deployment in regions with data sovereignty requirements where KVS is unavailable. Scales to 1M cameras per region. Redesigned the camera build system from a fragile manual process that took 3+ weeks per firmware update to a production-grade pipeline using the vendor SDK and official toolchain.
+                Self-managed video streaming platform replacing AWS Kinesis Video Streams across the entire camera fleet. Cameras generate HLS segments and upload directly to S3, delivered through CloudFront with signed cookie authentication. Achieves 10x cost reduction per camera, removes KVS&apos;s 10-session concurrency limit, and unblocks deployment in regions with data sovereignty requirements where KVS is unavailable. Scales to 1M cameras per region.
               </p>
             </div>
           </div>
