@@ -219,6 +219,7 @@ export default function Home() {
                 <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Lead two teams building the Optics video platform, securing AWS data centers, fulfillment centers, and Prime Air facilities worldwide</li>
                 <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Design ML-powered threat detection and camera compliance systems replacing manual security processes</li>
                 <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Architect resilient on-premises edge computing and video streaming solutions for network-isolated environments</li>
+                <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Redesign video streaming architecture from Kinesis Video Streams to a self-managed S3/CloudFront solution, achieving 10x cost reduction per camera</li>
                 <li className="flex gap-2"><span className="text-purple-400 shrink-0">&#8226;</span>Drive zero-touch provisioning roadmap across multiple organizations, automating device deployment for new data center builds</li>
               </ul>
             </div>
