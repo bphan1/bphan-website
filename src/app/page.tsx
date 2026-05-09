@@ -179,13 +179,14 @@ export default function Home() {
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-10 h-10 bg-gradient-to-br from-pink-500 to-rose-500 rounded-lg flex items-center justify-center">
                   <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                 </div>
-                <h3 className="text-xl font-semibold text-white">OSCAR (Camera Compliance)</h3>
+                <h3 className="text-xl font-semibold text-white">OVS (Optics Video Streams)</h3>
               </div>
               <p className="text-slate-300 leading-relaxed">
-                AI system continuously monitoring 300,000+ cameras for coverage gaps, field-of-view drift, and video quality issues. Three complementary detection mechanisms cut issue detection from 18-month manual audit cycles to 5 seconds. Reduced daily operator review from 1,037 cameras to 21. Adopted by a second team without re-engineering the core system.
+                Self-managed video streaming platform replacing AWS Kinesis Video Streams across the entire camera fleet. Cameras generate HLS segments and upload directly to S3, delivered through CloudFront with signed cookie authentication. Achieves 10x cost reduction per camera, removes KVS&apos;s 10-session concurrency limit, and unblocks deployment in regions with data sovereignty requirements where KVS is unavailable. Scales to 1M cameras per region. Redesigned the camera build system from a fragile manual process that took 3+ weeks per firmware update to a production-grade pipeline using the vendor SDK and official toolchain.
               </p>
             </div>
           </div>
